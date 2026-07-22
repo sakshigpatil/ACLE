@@ -1,0 +1,72 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+.eggs/
+.Python
+build/
+dist/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/.parcel-cache/
+frontend/.turbo/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+
+# Local databases and uploads
+*.db
+*.sqlite3
+*.sqlite
+uploads/
+media/
+backend/uploads/
+backend/media/
+
+# Logs and temp files
+*.log
+logs/
+tmp/
+temp/
+*.swp
+*.swo
+*~
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Coverage / test artifacts
+coverage/
+.pytest_cache/
+
+# Optional local package caches
+pip-wheel-metadata/
